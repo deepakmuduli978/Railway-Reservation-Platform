@@ -38,4 +38,4 @@ const TrainSchema = new mongoose.Schema({
         required: true
     }
 });
-module.exports = mongoose.model('Train', TrainSchema);
+module.exports = mongoose.model('Trains', TrainSchema);
